@@ -30,7 +30,7 @@
 - [user-guide.md](user-guide.md): راهنمای کاربری
 
 ## لینک Trello
-(لینک برد را اینجا بگذار)
+https://trello.com/b/F04kOfiD/student-request-system
 
 ## گزارش نهایی
 - **تحلیل:** مشکل روش فعلی بررسی و نقش‌ها، نیازمندی‌ها و User Storyها استخراج شد.
